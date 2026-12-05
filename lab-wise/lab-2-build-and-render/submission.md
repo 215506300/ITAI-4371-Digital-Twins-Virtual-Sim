@@ -1,0 +1,5 @@
+# Lab 2 Technical Abstract
+
+Capstone: Coffee Shop Order Counter (North Loop Systems)
+
+The system modeled is the order counter of a single coffee shop, the capstone workcell. Each 3D entity is mapped to the AnyLogic flow: the glass door is the arrival point (Source), the stanchion lane holds the line (Queue), the open register and barista form the Service, the roped-off second register is the tested fix, the red floor zone marks the sixth place where customers walk away, and the floor paths show arrival, served exit (Sink) and walk-away exit. The back bar espresso machine, grinders and brewer are shown as context only. An operational twin would require moderate fidelity, with live POS timestamps, a people counter and measured service times. The baseline geometry was intentionally simplified: the counter was kept to 2.0 x 0.7 x 1.1 m and drink preparation was reduced to one average service time. The barista and customers were included because people are the entities whose line length the twin measures.

@@ -1,0 +1,226 @@
+#usda 1.0
+(
+    defaultPrim = "root"
+    doc = "Blender v5.2.3 LTS"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "root" (
+    prepend apiSchemas = ["ColorSpaceAPI"]
+    customData = {
+        dictionary Blender = {
+            bool generated = 1
+        }
+    }
+)
+{
+    uniform token colorSpace:name = "lin_rec709_scene"
+
+    def Xform "Counter_01"
+    {
+        custom string userProperties:blender:object_name = "Counter_01"
+
+        def Xform "Counter_01_KickPlate"
+        {
+            custom string userProperties:blender:object_name = "Counter_01_KickPlate"
+            float3 xformOp:rotateXYZ = (0, -0, 0)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0, 0.029999999329447746, 0.05999999865889549)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+            def Mesh "Counter_01_KickPlate_mesh" (
+                active = true
+            )
+            {
+                float3[] extent = [(-0.95, -0.275, -0.06), (0.95, 0.275, 0.06)]
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [0, 1, 3, 2, 2, 3, 7, 6, 6, 7, 5, 4, 4, 5, 1, 0, 2, 6, 4, 0, 7, 3, 1, 5]
+                normal3f[] normals = [(-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (0, 1, 0), (0, 1, 0), (0, 1, 0), (0, 1, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, 1)] (
+                    interpolation = "faceVarying"
+                )
+                point3f[] points = [(-0.95, -0.275, -0.06), (-0.95, -0.275, 0.06), (-0.95, 0.275, -0.06), (-0.95, 0.275, 0.06), (0.95, -0.275, -0.06), (0.95, -0.275, 0.06), (0.95, 0.275, -0.06), (0.95, 0.275, 0.06)]
+                texCoord2f[] primvars:st = [(0.375, 0), (0.375, 1), (0.125, 0.75), (0.625, 0), (0.625, 1), (0.875, 0.75), (0.375, 0.25), (0.125, 0.5), (0.625, 0.25), (0.875, 0.5), (0.375, 0.75), (0.625, 0.75), (0.375, 0.5), (0.625, 0.5)] (
+                    interpolation = "faceVarying"
+                )
+                int[] primvars:st:indices = [0, 3, 8, 6, 6, 8, 13, 12, 12, 13, 11, 10, 10, 11, 4, 1, 7, 12, 10, 2, 13, 9, 5, 11]
+                uniform token subdivisionScheme = "none"
+                custom string userProperties:blender:data_name = "Counter_01_KickPlate_mesh"
+            }
+        }
+
+        def Xform "Counter_01_Countertop"
+        {
+            custom string userProperties:blender:object_name = "Counter_01_Countertop"
+            float3 xformOp:rotateXYZ = (0, -0, 0)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0, -0.03999999910593033, 1.0700000524520874)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+            def Mesh "Counter_01_Countertop_mesh" (
+                active = true
+            )
+            {
+                float3[] extent = [(-1.05, -0.39, -0.03), (1.05, 0.39, 0.03)]
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [0, 1, 3, 2, 2, 3, 7, 6, 6, 7, 5, 4, 4, 5, 1, 0, 2, 6, 4, 0, 7, 3, 1, 5]
+                normal3f[] normals = [(-0.99999994, 0, 0), (-0.99999994, 0, 0), (-0.99999994, 0, 0), (-0.99999994, 0, 0), (0, 1, 0), (0, 1, 0), (0, 1, 0), (0, 1, 0), (0.99999994, 0, 0), (0.99999994, 0, 0), (0.99999994, 0, 0), (0.99999994, 0, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, 1)] (
+                    interpolation = "faceVarying"
+                )
+                point3f[] points = [(-1.05, -0.39, -0.03), (-1.05, -0.39, 0.03), (-1.05, 0.39, -0.03), (-1.05, 0.39, 0.03), (1.05, -0.39, -0.03), (1.05, -0.39, 0.03), (1.05, 0.39, -0.03), (1.05, 0.39, 0.03)]
+                texCoord2f[] primvars:st = [(0.375, 0), (0.375, 1), (0.125, 0.75), (0.625, 0), (0.625, 1), (0.875, 0.75), (0.375, 0.25), (0.125, 0.5), (0.625, 0.25), (0.875, 0.5), (0.375, 0.75), (0.625, 0.75), (0.375, 0.5), (0.625, 0.5)] (
+                    interpolation = "faceVarying"
+                )
+                int[] primvars:st:indices = [0, 3, 8, 6, 6, 8, 13, 12, 12, 13, 11, 10, 10, 11, 4, 1, 7, 12, 10, 2, 13, 9, 5, 11]
+                uniform token subdivisionScheme = "none"
+                custom string userProperties:blender:data_name = "Counter_01_Countertop_mesh"
+            }
+        }
+
+        def Xform "Counter_01_Cabinet"
+        {
+            custom string userProperties:blender:object_name = "Counter_01_Cabinet"
+            float3 xformOp:rotateXYZ = (0, -0, 0)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0, 0, 0.5)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+            def Mesh "Counter_01_Cabinet_mesh" (
+                active = true
+            )
+            {
+                float3[] extent = [(-1, -0.325, -0.5), (1, 0.325, 0.5)]
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [0, 1, 3, 2, 2, 3, 7, 6, 6, 7, 5, 4, 4, 5, 1, 0, 2, 6, 4, 0, 7, 3, 1, 5]
+                normal3f[] normals = [(-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (0, 1, 0), (0, 1, 0), (0, 1, 0), (0, 1, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, 1)] (
+                    interpolation = "faceVarying"
+                )
+                point3f[] points = [(-1, -0.325, -0.5), (-1, -0.325, 0.5), (-1, 0.325, -0.5), (-1, 0.325, 0.5), (1, -0.325, -0.5), (1, -0.325, 0.5), (1, 0.325, -0.5), (1, 0.325, 0.5)]
+                texCoord2f[] primvars:st = [(0.375, 0), (0.375, 1), (0.125, 0.75), (0.625, 0), (0.625, 1), (0.875, 0.75), (0.375, 0.25), (0.125, 0.5), (0.625, 0.25), (0.875, 0.5), (0.375, 0.75), (0.625, 0.75), (0.375, 0.5), (0.625, 0.5)] (
+                    interpolation = "faceVarying"
+                )
+                int[] primvars:st:indices = [0, 3, 8, 6, 6, 8, 13, 12, 12, 13, 11, 10, 10, 11, 4, 1, 7, 12, 10, 2, 13, 9, 5, 11]
+                uniform token subdivisionScheme = "none"
+                custom string userProperties:blender:data_name = "Counter_01_Cabinet_mesh"
+            }
+        }
+    }
+
+    def Xform "Register_02"
+    {
+        custom string userProperties:blender:object_name = "Register_02"
+
+        def Xform "Register_02_Stand"
+        {
+            custom string userProperties:blender:object_name = "Register_02_Stand"
+            float3 xformOp:rotateXYZ = (0, -0, 0)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.550000011920929, 0.14000000059604645, 1.3600000143051147)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+            def Mesh "Register_02_Stand_mesh" (
+                active = true
+            )
+            {
+                float3[] extent = [(-0.03, -0.03, -0.1), (0.03, 0.03, 0.1)]
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [0, 1, 3, 2, 2, 3, 7, 6, 6, 7, 5, 4, 4, 5, 1, 0, 2, 6, 4, 0, 7, 3, 1, 5]
+                normal3f[] normals = [(-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (0, 1, 0), (0, 1, 0), (0, 1, 0), (0, 1, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, 0, -0.99999994), (0, 0, -0.99999994), (0, 0, -0.99999994), (0, 0, -0.99999994), (0, 0, 0.99999994), (0, 0, 0.99999994), (0, 0, 0.99999994), (0, 0, 0.99999994)] (
+                    interpolation = "faceVarying"
+                )
+                point3f[] points = [(-0.03, -0.03, -0.1), (-0.03, -0.03, 0.1), (-0.03, 0.03, -0.1), (-0.03, 0.03, 0.1), (0.03, -0.03, -0.1), (0.03, -0.03, 0.1), (0.03, 0.03, -0.1), (0.03, 0.03, 0.1)]
+                texCoord2f[] primvars:st = [(0.375, 0), (0.375, 1), (0.125, 0.75), (0.625, 0), (0.625, 1), (0.875, 0.75), (0.375, 0.25), (0.125, 0.5), (0.625, 0.25), (0.875, 0.5), (0.375, 0.75), (0.625, 0.75), (0.375, 0.5), (0.625, 0.5)] (
+                    interpolation = "faceVarying"
+                )
+                int[] primvars:st:indices = [0, 3, 8, 6, 6, 8, 13, 12, 12, 13, 11, 10, 10, 11, 4, 1, 7, 12, 10, 2, 13, 9, 5, 11]
+                uniform token subdivisionScheme = "none"
+                custom string userProperties:blender:data_name = "Register_02_Stand_mesh"
+            }
+        }
+
+        def Xform "Register_02_Monitor"
+        {
+            custom string userProperties:blender:object_name = "Register_02_Monitor"
+            float3 xformOp:rotateXYZ = (0, -0, 0)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.550000011920929, 0.14000000059604645, 1.5199999809265137)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+            def Mesh "Register_02_Monitor_mesh" (
+                active = true
+            )
+            {
+                float3[] extent = [(-0.22, -0.025, -0.15), (0.22, 0.025, 0.15)]
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [0, 1, 3, 2, 2, 3, 7, 6, 6, 7, 5, 4, 4, 5, 1, 0, 2, 6, 4, 0, 7, 3, 1, 5]
+                normal3f[] normals = [(-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (0, 1, 0), (0, 1, 0), (0, 1, 0), (0, 1, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, 0, -0.99999994), (0, 0, -0.99999994), (0, 0, -0.99999994), (0, 0, -0.99999994), (0, 0, 0.99999994), (0, 0, 0.99999994), (0, 0, 0.99999994), (0, 0, 0.99999994)] (
+                    interpolation = "faceVarying"
+                )
+                point3f[] points = [(-0.22, -0.025, -0.15), (-0.22, -0.025, 0.15), (-0.22, 0.025, -0.15), (-0.22, 0.025, 0.15), (0.22, -0.025, -0.15), (0.22, -0.025, 0.15), (0.22, 0.025, -0.15), (0.22, 0.025, 0.15)]
+                texCoord2f[] primvars:st = [(0.375, 0), (0.375, 1), (0.125, 0.75), (0.625, 0), (0.625, 1), (0.875, 0.75), (0.375, 0.25), (0.125, 0.5), (0.625, 0.25), (0.875, 0.5), (0.375, 0.75), (0.625, 0.75), (0.375, 0.5), (0.625, 0.5)] (
+                    interpolation = "faceVarying"
+                )
+                int[] primvars:st:indices = [0, 3, 8, 6, 6, 8, 13, 12, 12, 13, 11, 10, 10, 11, 4, 1, 7, 12, 10, 2, 13, 9, 5, 11]
+                uniform token subdivisionScheme = "none"
+                custom string userProperties:blender:data_name = "Register_02_Monitor_mesh"
+            }
+        }
+
+        def Xform "Register_02_Base"
+        {
+            custom string userProperties:blender:object_name = "Register_02_Base"
+            float3 xformOp:rotateXYZ = (0, -0, 0)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.550000011920929, 0.05999999865889549, 1.1799999475479126)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+            def Mesh "Register_02_Base_mesh" (
+                active = true
+            )
+            {
+                float3[] extent = [(-0.21, -0.23, -0.08), (0.21, 0.23, 0.08)]
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [0, 1, 3, 2, 2, 3, 7, 6, 6, 7, 5, 4, 4, 5, 1, 0, 2, 6, 4, 0, 7, 3, 1, 5]
+                normal3f[] normals = [(-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (0, 1, 0), (0, 1, 0), (0, 1, 0), (0, 1, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, 0, -0.99999994), (0, 0, -0.99999994), (0, 0, -0.99999994), (0, 0, -0.99999994), (0, 0, 0.99999994), (0, 0, 0.99999994), (0, 0, 0.99999994), (0, 0, 0.99999994)] (
+                    interpolation = "faceVarying"
+                )
+                point3f[] points = [(-0.21, -0.23, -0.08), (-0.21, -0.23, 0.08), (-0.21, 0.23, -0.08), (-0.21, 0.23, 0.08), (0.21, -0.23, -0.08), (0.21, -0.23, 0.08), (0.21, 0.23, -0.08), (0.21, 0.23, 0.08)]
+                texCoord2f[] primvars:st = [(0.375, 0), (0.375, 1), (0.125, 0.75), (0.625, 0), (0.625, 1), (0.875, 0.75), (0.375, 0.25), (0.125, 0.5), (0.625, 0.25), (0.875, 0.5), (0.375, 0.75), (0.625, 0.75), (0.375, 0.5), (0.625, 0.5)] (
+                    interpolation = "faceVarying"
+                )
+                int[] primvars:st:indices = [0, 3, 8, 6, 6, 8, 13, 12, 12, 13, 11, 10, 10, 11, 4, 1, 7, 12, 10, 2, 13, 9, 5, 11]
+                uniform token subdivisionScheme = "none"
+                custom string userProperties:blender:data_name = "Register_02_Base_mesh"
+            }
+        }
+
+        def Xform "Register_02_CardReader"
+        {
+            custom string userProperties:blender:object_name = "Register_02_CardReader"
+            float3 xformOp:rotateXYZ = (0, -0, 0)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.11999999731779099, -0.18000000715255737, 1.1299999952316284)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+            def Mesh "Register_02_CardReader_mesh" (
+                active = true
+            )
+            {
+                float3[] extent = [(-0.055, -0.085, -0.03), (0.055, 0.085, 0.03)]
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [0, 1, 3, 2, 2, 3, 7, 6, 6, 7, 5, 4, 4, 5, 1, 0, 2, 6, 4, 0, 7, 3, 1, 5]
+                normal3f[] normals = [(-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (0, 1, 0), (0, 1, 0), (0, 1, 0), (0, 1, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, 1)] (
+                    interpolation = "faceVarying"
+                )
+                point3f[] points = [(-0.055, -0.085, -0.03), (-0.055, -0.085, 0.03), (-0.055, 0.085, -0.03), (-0.055, 0.085, 0.03), (0.055, -0.085, -0.03), (0.055, -0.085, 0.03), (0.055, 0.085, -0.03), (0.055, 0.085, 0.03)]
+                texCoord2f[] primvars:st = [(0.375, 0), (0.375, 1), (0.125, 0.75), (0.625, 0), (0.625, 1), (0.875, 0.75), (0.375, 0.25), (0.125, 0.5), (0.625, 0.25), (0.875, 0.5), (0.375, 0.75), (0.625, 0.75), (0.375, 0.5), (0.625, 0.5)] (
+                    interpolation = "faceVarying"
+                )
+                int[] primvars:st:indices = [0, 3, 8, 6, 6, 8, 13, 12, 12, 13, 11, 10, 10, 11, 4, 1, 7, 12, 10, 2, 13, 9, 5, 11]
+                uniform token subdivisionScheme = "none"
+                custom string userProperties:blender:data_name = "Register_02_CardReader_mesh"
+            }
+        }
+    }
+}
+
